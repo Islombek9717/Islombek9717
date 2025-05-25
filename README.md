@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @Islombek9717
+- 👋 Hi, I’m Islombek Sultonov 
 - 👀 I’m interested in Front-end development
 - 🌱 I’m currently learning React.js
 - 💞️ I’m currently doing Houzing project 
